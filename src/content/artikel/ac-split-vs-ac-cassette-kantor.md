@@ -1,6 +1,6 @@
 ---
-title: 'Perbandingan AC Split vs AC Cassette untuk Ruang Kantor'
-description: 'Panduan memilih AC Split dinding atau AC Cassette 4-Way plafon untuk ruang kantor: perbandingan harga unit, distribusi angin, estetika, dan biaya servis.'
+title: 'Jasa Pasang & Jual AC Split vs AC Cassette Kantor Bergaransi'
+description: 'Cari jasa pasang dan pengadaan AC Split atau AC Cassette 4-Way untuk kantor? Cek perbandingan harga unit, distribusi angin, dan penawaran B2B Sentra AC.'
 publishDate: '2026-09-17'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Panduan Memilih AC'

@@ -1,6 +1,6 @@
 ---
-title: 'Panduan Sewa AC Standing 5 PK & 10 PK untuk Event dan Kantor'
-description: 'Panduan lengkap sewa AC standing 5 PK dan 10 PK harian, mingguan, serta bulanan untuk event korporat, pameran, & kantor sementara lengkap dengan daya PLN.'
+title: 'Jasa Sewa AC Standing 5 PK & 10 PK untuk Event & Kantor'
+description: 'Sewa rental AC Standing Floor 5 PK & 10 PK siap kirim cepat untuk event, tenda roder, kantor, dan pabrik. Termasuk pasang, kabel power, dan teknisi Sentra AC.'
 publishDate: '2026-10-10'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Sewa AC Komersial'

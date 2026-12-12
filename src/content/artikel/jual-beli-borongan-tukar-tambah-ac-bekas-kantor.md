@@ -1,6 +1,6 @@
 ---
-title: 'Cara Jual Borongan & Tukar Tambah AC Bekas Kantor Perusahaan'
-description: 'Solusi jual beli borongan lelang dan tukar tambah AC bekas kantor, hotel, serta pabrik ke unit AC baru hemat listrik dengan proses taksiran transparan.'
+title: 'Jasa Jual Beli Borongan & Tukar Tambah AC Bekas Kantor'
+description: 'Terima beli AC bekas kantor borongan, lelang gedung, dan tukar tambah unit baru bergaransi. Survey cepat, jasa bongkar rapi, dan harga kompetitif Sentra AC.'
 publishDate: '2026-10-13'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Jual Beli AC Bekas'

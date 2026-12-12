@@ -1,6 +1,6 @@
 ---
-title: 'Spesifikasi Standar AC Presisi (PAC) untuk Ruang Server & Data Center 24 Jam'
-description: 'Standar pendingin AC presisi (Precision Air Conditioning / PAC) ruang server IT dan data center. Kontrol suhu 18C-22C, kelembapan 45%-55% RH, dan redundansi N+1.'
+title: 'Jual & Jasa Pasang AC Presisi (PAC) Ruang Server Data Center'
+description: 'Pengadaan dan jasa instalasi AC Presisi (PAC) 24 jam untuk ruang server dan data center. Kontrol suhu & kelembapan stabil, bergaransi resmi Sentra AC.'
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Solusi Korporasi'

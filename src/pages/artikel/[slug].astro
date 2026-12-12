@@ -43,8 +43,28 @@ const combinedJsonLd = {
   '@graph': [articleJsonLd, breadcrumbJsonLd],
 };
 
+const ID_MONTHS: Record<string, string> = {
+  Januari: 'January',
+  Februari: 'February',
+  Maret: 'March',
+  April: 'April',
+  Mei: 'May',
+  Juni: 'June',
+  Juli: 'July',
+  Agustus: 'August',
+  September: 'September',
+  Oktober: 'October',
+  November: 'November',
+  Desember: 'December',
+};
+
 function formatDate(dateStr: string) {
-  const d = new Date(dateStr);
+  const normalized = dateStr.replace(
+    /\b(Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember)\b/gi,
+    (m) => ID_MONTHS[m.charAt(0).toUpperCase() + m.slice(1).toLowerCase()] || m
+  );
+  const d = new Date(normalized);
+  if (Number.isNaN(d.getTime())) return dateStr;
   return d.toLocaleDateString('id-ID', {
     day: 'numeric',
     month: 'long',

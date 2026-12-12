@@ -1,6 +1,6 @@
 ---
-title: 'Standar Jasa Service AC Kantor, Perusahaan & Gedung Bisnis'
-description: 'Mengenal SOP jasa service AC panggilan untuk kantor, perusahaan, pabrik, dan gedung: penanganan AC bocor air, tidak dingin, isi freon, & ganti kompresor.'
+title: 'Jasa Service AC Kantor, Perusahaan & Gedung Bergaransi Resmi'
+description: 'Layanan jasa service AC kantor, gedung, dan pabrik dengan teknisi HVAC tersertifikasi, SLA cepat, faktur pajak B2B, dan garansi pengerjaan dari Sentra AC.'
 publishDate: '2026-10-14'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Service & Perbaikan'

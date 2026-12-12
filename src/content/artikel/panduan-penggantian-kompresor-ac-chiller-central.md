@@ -1,6 +1,6 @@
 ---
-title: 'Prosedur Penggantian Kompresor AC Sentral & Chiller Gedung: Vakum & Flushing'
-description: 'SOP teknis penggantian kompresor scroll, screw, dan semi-hermetic AC sentral gedung. Pembilasan kontaminasi asam oli, leak test nitrogen 450 psi, dan deep vacuum.'
+title: 'Jasa Ganti Kompresor & Overhaul AC Chiller Central Gedung'
+description: 'Layanan jasa perbaikan, penggantian kompresor, vakum, dan overhaul AC Chiller dan AC Sentral gedung/pabrik oleh teknisi HVAC berpengalaman Sentra AC.'
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Service & Maintenance'

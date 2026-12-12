@@ -1,6 +1,6 @@
 ---
-title: 'Perhitungan External Static Pressure (ESP) & Dimensi Ducting AC Central Pabrik'
-description: 'Panduan teknis menghitung static pressure loss, gesekan udara BJLS, dan penentuan dimensi ducting AC central serta AHU pada ruang produksi pabrik.'
+title: 'Jasa Pembuatan & Instalasi Ducting AC Central Pabrik Presisi'
+description: 'Kontraktor jasa pembuatan ducting BJLS/PIR dan kalkulasi ESP AC central pabrik serta gudang. Fabrikasi presisi, pasang rapi, dan RAB transparan Sentra AC.'
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Desain & Rekayasa'

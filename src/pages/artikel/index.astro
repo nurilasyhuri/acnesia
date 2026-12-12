@@ -4,9 +4,33 @@ import Breadcrumb from '../../components/common/Breadcrumb.astro';
 import { getCollection } from 'astro:content';
 import { getBreadcrumbSchema, ensureAbsoluteUrl } from '../../utils/seo';
 
+const ID_MONTHS: Record<string, string> = {
+  Januari: 'January',
+  Februari: 'February',
+  Maret: 'March',
+  April: 'April',
+  Mei: 'May',
+  Juni: 'June',
+  Juli: 'July',
+  Agustus: 'August',
+  September: 'September',
+  Oktober: 'October',
+  November: 'November',
+  Desember: 'December',
+};
+
+function parseIndoDate(dateStr: string): Date {
+  const normalized = dateStr.replace(
+    /\b(Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember)\b/gi,
+    (m) => ID_MONTHS[m.charAt(0).toUpperCase() + m.slice(1).toLowerCase()] || m
+  );
+  const d = new Date(normalized);
+  return Number.isNaN(d.getTime()) ? new Date(0) : d;
+}
+
 const articles = await getCollection('artikel');
 const sortedArticles = articles.sort(
-  (a, b) => new Date(b.data.publishDate).getTime() - new Date(a.data.publishDate).getTime()
+  (a, b) => parseIndoDate(b.data.publishDate).getTime() - parseIndoDate(a.data.publishDate).getTime()
 );
 
 const featuredArticle = sortedArticles[0];
@@ -14,13 +38,14 @@ const regularArticles = sortedArticles.slice(1);
 
 const breadcrumbs = [
   { name: 'Beranda', url: '/' },
-  { name: 'Artikel & Panduan AC', url: '/artikel/' },
+  { name: 'Artikel & Layanan AC', url: '/artikel/' },
 ];
 
 const breadcrumbSchema = getBreadcrumbSchema(breadcrumbs);
 
 function formatDate(dateStr: string) {
-  const d = new Date(dateStr);
+  const d = parseIndoDate(dateStr);
+  if (d.getTime() === 0) return dateStr;
   return d.toLocaleDateString('id-ID', {
     day: 'numeric',
     month: 'long',
@@ -30,17 +55,17 @@ function formatDate(dateStr: string) {
 ---
 
 <BaseLayout
-  title="Panduan Hitung PK, Harga, Pasang & Service AC Kantor - Sentra AC"
-  description="Kumpulan artikel panduan menghitung kapasitas PK AC ruangan, perbandingan AC Split vs Cassette, jadwal cuci AC, & tips hemat listrik kantor dari Sentra AC."
+  title="Jasa Pasang, Sewa, Service & Pengadaan AC Industri - Sentra AC"
+  description="Layanan jasa pasang AC kantor, sewa AC standing 5-10 PK, pembuatan ducting BJLS, service chiller/VRV, dan jual beli AC bekas bergaransi resmi Sentra AC."
   canonical={ensureAbsoluteUrl('/artikel/')}
   jsonLd={breadcrumbSchema}
   keywords={[
-    'artikel ac kantor',
-    'panduan menghitung pk ac',
-    'perawatan ac berkala',
-    'ac cassette vs split',
-    'kontrak maintenance hvac',
-    'sentra ac malang',
+    'jasa pasang ac kantor',
+    'sewa ac standing floor',
+    'jasa pembuatan ducting ac',
+    'jasa service ac vrv chiller',
+    'kontrak maintenance ac perusahaan',
+    'jual beli ac bekas kantor',
   ]}
 >
   <div class="bg-white">
@@ -54,10 +79,10 @@ function formatDate(dateStr: string) {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl space-y-3">
         <h1 class="text-2xl sm:text-4xl font-bold text-slate-950 tracking-tight leading-tight">
-          Panduan Teknis Hitung PK, Perawatan, Pasang &amp; Pemilihan AC Kantor
+          Layanan Jasa Pasang, Sewa, Service &amp; Pengadaan AC Kantor &amp; Pabrik
         </h1>
         <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Disusun oleh tim teknisi dan praktisi HVAC Sentra AC untuk membantu manajer fasilitas, pengelola gedung, serta tim pengadaan memilih kapasitas AC yang tepat, merawat kompresor, dan menekan biaya listrik operasional.
+          Solusi HVAC komersial dan industri dari Sentra AC: mulai dari jasa pengadaan &amp; pemasangan AC Split, Cassette, VRV/VRF, pembuatan ducting BJLS/PIR, sewa AC Standing Floor, hingga kontrak maintenance &amp; jual beli AC bekas kantor bergaransi resmi.
         </p>
       </div>
     </div>

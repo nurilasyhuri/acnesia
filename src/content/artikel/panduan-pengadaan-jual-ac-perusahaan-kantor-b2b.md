@@ -1,6 +1,6 @@
 ---
-title: 'Panduan Jual Beli & Pengadaan AC Kantor dan Perusahaan B2B'
-description: 'Standar pengadaan dan jual beli AC baru multi-unit untuk perusahaan, kantor, instansi, serta gedung lengkap dengan RAB, SPK, BAP, & e-Faktur Pajak PPN.'
+title: 'Supplier Jual & Jasa Pengadaan AC Kantor Perusahaan B2B'
+description: 'Distributor dan kontraktor pengadaan AC baru untuk kantor, hotel, dan pabrik. Unit resmi bergaransi, jasa instalasi rapi, dan penawaran harga B2B Sentra AC.'
 publishDate: '2026-10-12'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Pengadaan B2B'

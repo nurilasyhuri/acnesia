@@ -1,6 +1,6 @@
 ---
-title: 'SOP Jasa Cuci AC Steam Berkala untuk Kantor dan Perusahaan'
-description: 'Pentingnya cuci AC steam bertekanan tinggi untuk puluhan unit AC kantor, perusahaan, dan pabrik guna mencegah bocor lendir, bau apak, & boros daya listrik.'
+title: 'Jasa Cuci AC Steam Kantor, Perusahaan & Gedung Panggilan'
+description: 'Layanan jasa cuci AC steam profesional untuk kantor, gedung, dan pabrik. Bebas kotoran, dingin maksimal, jadwal fleksibel, dan garansi layanan Sentra AC.'
 publishDate: '2026-10-14'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Cuci & Maintenance AC'

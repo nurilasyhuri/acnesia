@@ -1,6 +1,6 @@
 ---
-title: 'Panduan Pemasangan VAV (Variable Air Volume) Box Hemat Energi Gedung Bertingkat'
-description: 'SOP instalasi VAV box pada sistem AC central gedung bertingkat: kalibrasi actuator damper, sensor aliran udara pitot tube, dan penghematan energi VFD chiller.'
+title: 'Jasa Pemasangan & Pengadaan VAV Box AC Central Gedung'
+description: 'Kontraktor jasa pemasangan dan pengadaan VAV (Variable Air Volume) Box untuk efisiensi energi AC central gedung bertingkat dan pabrik oleh Sentra AC.'
 publishDate: '01 November 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'HVAC Komersial'

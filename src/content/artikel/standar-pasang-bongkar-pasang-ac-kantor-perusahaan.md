@@ -1,6 +1,6 @@
 ---
-title: 'Standar Jasa Pasang & Bongkar Pasang AC Kantor Perusahaan'
-description: 'Panduan teknis instalasi pasang AC baru dan bongkar pasang relokasi AC kantor antar gedung dengan pipa tembaga tebal ASTM serta wajib mesin vakum digital.'
+title: 'Jasa Pasang & Bongkar Pasang AC Kantor Perusahaan Bergaransi'
+description: 'Kontraktor jasa pasang dan bongkar pasang relokasi AC kantor, ruko, dan gedung. Pipa tembaga standar ASTM, uji vakum ketat, dan garansi instalasi Sentra AC.'
 publishDate: '2026-10-15'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Instalasi & Relokasi'

@@ -1,6 +1,6 @@
 ---
-title: 'Panduan Pemeliharaan & Troubleshooting Sistem AC VRV VRF Gedung Perkantoran'
-description: 'SOP perawatan berkala sistem pendingin AC VRV / VRF gedung bertingkat. Kalibrasi EEV, deteksi error code komunikasi inverter, dan penanganan kebocoran refrigerant.'
+title: 'Jasa Service & Kontrak Maintenance AC VRV / VRF Gedung'
+description: 'Kontraktor jasa service, cuci chemical, dan preventive maintenance AC VRV/VRF gedung perkantoran dan hotel. Diagnosis error akurat dan bergaransi Sentra AC.'
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Service & Maintenance'

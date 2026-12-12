@@ -1,6 +1,6 @@
 ---
-title: 'Keuntungan Kontrak Maintenance AC Berkala bagi Perusahaan'
-description: 'Perbandingan biaya service AC panggilan vs kontrak maintenance AC tahunan ber-SLA untuk efisiensi anggaran, pencegahan kompresor rusak, & audit perusahaan.'
+title: 'Jasa Kontrak Maintenance AC Perusahaan & Gedung (AMC B2B)'
+description: 'Layanan kontrak service dan preventive maintenance AC berkala untuk perusahaan, gedung, dan pabrik. Cegah downtime, hemat listrik, dan bergaransi Sentra AC.'
 publishDate: '2026-09-21'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Corporate Cooling'

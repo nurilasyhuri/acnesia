@@ -1,6 +1,6 @@
 ---
-title: 'Cara Menghitung Kebutuhan PK & BTU AC Ruangan Kantor'
-description: 'Rumus praktis cara menghitung kapasitas PK dan BTU/h AC berdasarkan luas ruangan kantor agar pendinginan optimal, kompresor awet, & hemat tagihan listrik.'
+title: 'Jasa Survey, Hitung PK & Pasang AC Kantor & Pabrik Resmi'
+description: 'Butuh jasa hitung kebutuhan PK AC dan pemasangan profesional untuk kantor atau pabrik? Sentra AC siap survey lokasi, pengadaan unit, dan instalasi bergaransi.'
 publishDate: '2026-09-15'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Panduan Memilih AC'

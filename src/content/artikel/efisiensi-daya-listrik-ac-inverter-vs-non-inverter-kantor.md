@@ -1,6 +1,6 @@
 ---
-title: 'Analisis Penghematan Listrik AC Inverter vs Non-Inverter untuk Ruang Kerja B2B'
-description: 'Perbandingan konsumsi daya listrik kWh AC inverter vs konvensional fixed speed untuk gedung kantor dan komersial. Return on investment (ROI) dan payback period.'
+title: 'Jual & Jasa Pasang AC Inverter Hemat Listrik untuk Kantor B2B'
+description: 'Pengadaan dan jasa pasang AC Inverter hemat listrik untuk kantor, ruko, dan pabrik. Bandingkan efisiensi daya kWh serta minta penawaran harga B2B Sentra AC.'
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Pengadaan AC'
