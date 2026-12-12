@@ -10,6 +10,10 @@ tags:
   - 'perbaikan ac gedung'
   - 'ac kantor tidak dingin'
   - 'jasa isi freon ac kantor'
+  - 'jasa pasang ac kantor'
+  - 'kontraktor ac industri'
+  - 'harga pengadaan ac komersial'
+  - 'jasa service ac b2b'
 heroImage: '/images/services/service-ac-kantor.webp'
 featured: false
 ---
@@ -57,3 +61,22 @@ Jika tekanan freon terbukti turun di bawah standar (misalnya di bawah 120–140 
 Apabila perusahaan Anda memiliki lebih dari **5 hingga 10 unit AC**, mengandalkan servis panggilan saat AC sudah terlanjur rusak (*corrective maintenance*) akan jauh lebih mahal dibandingkan perawatan pencegahan terjadwal.
 
 Pelajari perbandingan penghematannya pada artikel **[Keuntungan Kontrak Maintenance AC Berkala bagi Perusahaan](/artikel/manfaat-kontrak-maintenance-ac-perusahaan/)** atau langsung jadwalkan kunjungan teknisi kami melalui halaman **[Kontak & Hotline Service AC Sentra AC](/kontak/)**.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

@@ -4,7 +4,7 @@ description: 'Layanan service ac vrv vrf profesional di Jakarta Barat, DKI Jakar
 publishDate: '7 Desember 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'ac-commercial'
-tags: ['ac jakarta barat', 'service ac jakarta barat', 'service ac vrv vrf', 'service ac vrv', 'maintenance vrf gedung', 'cuci chemical vrf', 'hvac commercial office']
+tags: ['ac jakarta barat', 'service ac jakarta barat', 'service ac vrv vrf', 'service ac vrv', 'maintenance vrf gedung', 'cuci chemical vrf', 'hvac commercial office', 'jasa pasang ac vrv vrf', 'kontraktor ac vrf gedung', 'harga pengadaan ac vrv', 'jasa service ac vrf']
 heroImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -122,3 +122,22 @@ Optimalkan sistem pendingin di fasilitas gedung dan pabrik Anda di wilayah **Jak
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Kontraktor Pemasangan, Pengadaan & Jasa Service AC VRV / VRF
+
+Percayakan kebutuhan **jasa pasang AC VRV/VRF**, **pengadaan AC gedung bertingkat**, dan **jasa service AC VRF** kepada **Sentra AC**. Kami menangani perancangan beban pendinginan, instalasi pipa tembaga & refnet joint, hingga commissioning sistem.
+
+- **Pengadaan & Jasa Pasang AC VRV / VRF Resmi**: Unit bergaransi resmi dengan instalasi pipa tembaga standar pabrik dan uji tekan nitrogen.
+- **Jasa Service & Cuci Chemical AC VRV/VRF**: Diagnosis error code akurat menggunakan PCB checker dan manifold digital.
+- **RAB & Harga Pengadaan AC Gedung Transparan**: Cocok untuk proyek perkantoran, hotel, rumah sakit, dan kampus.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga pengadaan dan jasa pemasangan AC VRV/VRF untuk gedung kantor?**
+Harga paket pengadaan dan pasang AC VRV/VRF bergantung pada total kapasitas HP outdoor, jumlah indoor, dan panjang jalur pipa. Kami menyusun kalkulasi BTU dan RAB detail setelah survey atau review denah MEP.
+
+**Apakah Sentra AC menyediakan garansi instalasi sistem VRV/VRF?**
+Ya, setiap pemasangan disertai garansi instalasi, hasil uji vakum <500 micron, dan dukungan purnajual kontrak preventive maintenance.

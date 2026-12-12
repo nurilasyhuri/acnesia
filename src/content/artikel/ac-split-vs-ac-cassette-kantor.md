@@ -9,6 +9,10 @@ tags:
   - 'ac kantor modern'
   - 'ac cassette plafon'
   - 'pengadaan ac kantor'
+  - 'jasa pasang ac kantor'
+  - 'kontraktor ac industri'
+  - 'harga pengadaan ac komersial'
+  - 'jasa service ac b2b'
 heroImage: '/images/services/ac-split-vs-cassette.webp'
 featured: true
 ---
@@ -51,3 +55,22 @@ Berikut adalah perbandingan mendalam berdasarkan parameter teknis dan operasiona
 ### Kesimpulan Rekomendasi Sentra AC
 
 Untuk **ruang kerja direksi, ruang server mini, atau bilik meeting 1-4 orang**, menggunakan **AC Split Inverter** adalah opsi paling tepat dan hemat biaya. Namun, untuk **area kerja terbuka (open office), ruang rapat dewan direksi, dan aula komersial**, memasang **AC Cassette** adalah investasi jangka panjang terbaik untuk menjaga sirkulasi udara stabil dan meningkatkan citra profesional kantor Anda.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

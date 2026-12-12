@@ -10,6 +10,10 @@ tags:
   - 'rental ac event kantor'
   - 'sewa ac bulanan kantor'
   - 'sewa ac 5 pk 10 pk'
+  - 'jasa sewa ac standing floor'
+  - 'harga rental ac standing 5 pk'
+  - 'sewa ac event pabrik'
+  - 'vendor sewa ac terdekat'
 heroImage: '/images/services/sewa-ac-standing.webp'
 featured: true
 ---
@@ -60,3 +64,22 @@ Agar proses instalasi di lapangan berjalan lancar dan tepat waktu (biasanya dila
 - **Izin Loading Barang Gedung (*Working Permit*):** Koordinasikan surat izin masuk barang (*loading/unloading*) dengan manajemen gedung agar instalasi dapat dieksekusi di luar jam sibuk kantor.
 
 Butuh perhitungan jumlah unit AC Standing yang pas untuk acara atau ruang kantor sementara Anda di Malang Raya dan Jawa Timur? Silakan hubungi tim teknis kami melalui halaman **[Kontak & Permintaan Penawaran (RFQ)](/kontak/)**.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Sewa AC Standing Floor & Harga Rental Harian/Bulanan
+
+Butuh **jasa sewa AC standing floor 5 PK & 10 PK** untuk event, tenda roder, pameran, atau backup pendinginan pabrik? **Sentra AC** menyediakan **layanan rental AC standing** siap kirim cepat lengkap dengan kabel power, pipa drain, dan teknisi standby.
+
+- **Sewa AC Standing 3 PK, 5 PK & 10 PK**: Unit terawat, dingin maksimal, siap pakai untuk kebutuhan harian, mingguan, maupun bulanan.
+- **Paket Rental AC Event & Pabrik Terima Beres**: Sudah termasuk pengiriman armada, bongkar pasang, dan pengecekan panel listrik.
+- **Harga Sewa AC Standing Kompetitif**: Penawaran khusus untuk penyewaan jumlah banyak atau kontrak operasional jangka panjang.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga sewa AC standing floor 5 PK dan 10 PK per hari?**
+Harga rental AC standing bervariasi sesuai kapasitas PK, jumlah unit, durasi sewa, dan lokasi pengiriman. Hubungi tim Sentra AC untuk mendapatkan daftar harga terbaru dan ketersediaan stok.
+
+**Apakah harga sewa AC standing sudah termasuk pemasangan dan kabel?**
+Ya, paket sewa sudah mencakup pengiriman, instalasi unit, kabel power standar, dan pembuangan air kondensasi agar lokasi tetap rapi dan kering.

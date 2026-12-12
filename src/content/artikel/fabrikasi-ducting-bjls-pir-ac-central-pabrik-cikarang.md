@@ -4,7 +4,7 @@ description: 'Layanan ducting ac central pabrik profesional di Cikarang, Jawa Ba
 publishDate: '21 November 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'ac-commercial'
-tags: ['ac cikarang', 'service ac cikarang', 'ducting ac central pabrik', 'fabrikasi ducting bjls', 'ducting pir komersial', 'ac split duct pabrik', 'hvac air handling unit']
+tags: ['ac cikarang', 'service ac cikarang', 'ducting ac central pabrik', 'fabrikasi ducting bjls', 'ducting pir komersial', 'ac split duct pabrik', 'hvac air handling unit', 'jasa pembuatan ducting ac', 'kontraktor ducting bjls', 'harga pasang ducting per m2', 'jasa fabrikasi ducting pabrik']
 heroImage: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -122,3 +122,22 @@ Optimalkan sistem pendingin di fasilitas gedung dan pabrik Anda di wilayah **Cik
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pembuatan Ducting, Instalasi & Harga AC Central Industri
+
+Membutuhkan **jasa pembuatan ducting BJLS/PIR**, **jasa fabrikasi ducting AC central**, atau **kontraktor HVAC pabrik** yang presisi dan bergaransi? **Sentra AC** melayani pengadaan material, instalasi ducting, hingga uji balancing airflow untuk gedung, pabrik, dan gudang di seluruh Indonesia.
+
+- **Jasa Pembuatan & Fabrikasi Ducting BJLS/PIR**: Fabrikasi presisi sesuai gambar kerja shop drawing dan standar SMACNA.
+- **Kontraktor Instalasi AC Central & Split Duct**: Pengerjaan rapi oleh teknisi bersertifikat K3 lengkap dengan isolasi thermal.
+- **Estimasi Harga Pasang Ducting Transparan**: Perhitungan RAB per m² jelas, tersedia opsi survey lokasi dan penawaran resmi B2B.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga jasa pembuatan dan pasang ducting AC per m²?**
+Harga jasa pembuatan ducting BJLS atau PIR tergantung ketebalan pelat, dimensi, lapisan isolasi, dan ketinggian pemasangan. Tim Sentra AC menyediakan survey lokasi dan RAB rinci sesuai spesifikasi proyek.
+
+**Apakah Sentra AC melayani kontrak pengadaan dan instalasi ducting pabrik di luar Jabodetabek?**
+Ya, kami melayani jasa kontraktor ducting dan AC central untuk kawasan industri di Jabodetabek, Jawa Barat, Jawa Tengah, Jawa Timur, Sumatera, Kalimantan, hingga Sulawesi.

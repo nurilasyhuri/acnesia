@@ -9,6 +9,10 @@ tags:
   - 'service ac berkala'
   - 'ac bocor tidak dingin'
   - 'tanda ac rusak'
+  - 'jasa pasang ac kantor'
+  - 'kontraktor ac industri'
+  - 'harga pengadaan ac komersial'
+  - 'jasa service ac b2b'
 heroImage: '/images/services/kapan-cuci-ac-kantor.webp'
 featured: false
 ---
@@ -45,3 +49,22 @@ Frekuensi cuci AC sangat bergantung pada kepadatan ruangan dan intensitas pemaka
 ### Solusi Pemeliharaan Terjadwal Sentra AC
 
 Jangan tunggu operasional kantor Anda lumpuh akibat AC yang mendadak mati total di tengah jam kerja sibuk. Sentra AC menyediakan layanan **Preventive Maintenance Terjadwal** yang dapat disesuaikan pada akhir pekan (Sabtu/Minggu) agar tidak mengganggu aktivitas kerja tim Anda.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

@@ -4,7 +4,7 @@ description: 'Standar pendingin AC presisi (Precision Air Conditioning / PAC) ru
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Solusi Korporasi'
-tags: ['AC Presisi', 'Ruang Server', 'Data Center', 'PAC Cooling', 'Sentra AC']
+tags: ['AC Presisi', 'Ruang Server', 'Data Center', 'PAC Cooling', 'Sentra AC', 'jasa pasang ac kantor', 'kontraktor ac industri', 'harga pengadaan ac komersial', 'jasa service ac b2b']
 heroImage: '/images/services/pengadaan-ac.webp'
 featured: false
 ---
@@ -64,3 +64,22 @@ Lindungi aset data dan infrastruktur digital vital perusahaan Anda bersama tekni
 
 - **WhatsApp Konsultasi Teknis:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Sentra%20AC,%20saya%20ingin%20konsultasi%20pendingin%20ruang%20server)
 - **Halaman Terkait:** [Solusi Ruang Server & Data Center](/solusi/) | [Pengadaan AC Baru](/pengadaan-ac/) | [Layanan Servis](/layanan/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

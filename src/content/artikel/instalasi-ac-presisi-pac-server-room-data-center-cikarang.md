@@ -4,7 +4,7 @@ description: 'Layanan ac presisi server room profesional di Cikarang, Jawa Barat
 publishDate: '19 November 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'ac-commercial'
-tags: ['ac cikarang', 'service ac cikarang', 'ac presisi server room', 'ac presisi server', 'precision air conditioner', 'pac data center', 'hvac cleanroom']
+tags: ['ac cikarang', 'service ac cikarang', 'ac presisi server room', 'ac presisi server', 'precision air conditioner', 'pac data center', 'hvac cleanroom', 'jasa pasang ac kantor', 'kontraktor ac industri', 'harga pengadaan ac komersial', 'jasa service ac b2b']
 heroImage: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -122,3 +122,22 @@ Optimalkan sistem pendingin di fasilitas gedung dan pabrik Anda di wilayah **Cik
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

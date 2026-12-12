@@ -4,7 +4,7 @@ description: 'SOP perawatan berkala sistem pendingin AC VRV / VRF gedung berting
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Service & Maintenance'
-tags: ['AC VRV', 'AC VRF', 'Maintenance Gedung', 'Service AC Kantor', 'HVAC Komersial']
+tags: ['AC VRV', 'AC VRF', 'Maintenance Gedung', 'Service AC Kantor', 'HVAC Komersial', 'jasa pasang ac vrv vrf', 'kontraktor ac vrf gedung', 'harga pengadaan ac vrv', 'jasa service ac vrf']
 heroImage: '/images/services/service-ac.webp'
 featured: false
 ---
@@ -67,3 +67,22 @@ Amankan keandalan sistem tata udara gedung kantor Anda bersama tim bersertifikas
 
 - **Hotline Kontrak Maintenance:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Sentra%20AC,%20saya%20ingin%20konsultasi%20kontrak%20service%20VRV%20gedung)
 - **Halaman Terkait:** [Layanan Service & Maintenance](/layanan/) | [Solusi Tata Udara Kantor](/solusi/) | [Kontak CS](/kontak/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Kontraktor Pemasangan, Pengadaan & Jasa Service AC VRV / VRF
+
+Percayakan kebutuhan **jasa pasang AC VRV/VRF**, **pengadaan AC gedung bertingkat**, dan **jasa service AC VRF** kepada **Sentra AC**. Kami menangani perancangan beban pendinginan, instalasi pipa tembaga & refnet joint, hingga commissioning sistem.
+
+- **Pengadaan & Jasa Pasang AC VRV / VRF Resmi**: Unit bergaransi resmi dengan instalasi pipa tembaga standar pabrik dan uji tekan nitrogen.
+- **Jasa Service & Cuci Chemical AC VRV/VRF**: Diagnosis error code akurat menggunakan PCB checker dan manifold digital.
+- **RAB & Harga Pengadaan AC Gedung Transparan**: Cocok untuk proyek perkantoran, hotel, rumah sakit, dan kampus.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga pengadaan dan jasa pemasangan AC VRV/VRF untuk gedung kantor?**
+Harga paket pengadaan dan pasang AC VRV/VRF bergantung pada total kapasitas HP outdoor, jumlah indoor, dan panjang jalur pipa. Kami menyusun kalkulasi BTU dan RAB detail setelah survey atau review denah MEP.
+
+**Apakah Sentra AC menyediakan garansi instalasi sistem VRV/VRF?**
+Ya, setiap pemasangan disertai garansi instalasi, hasil uji vakum <500 micron, dan dukungan purnajual kontrak preventive maintenance.

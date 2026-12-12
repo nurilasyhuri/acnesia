@@ -4,7 +4,7 @@ description: 'Layanan sewa ac standing profesional di Jakarta Selatan, DKI Jakar
 publishDate: '29 November 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'ac-floor-standing'
-tags: ['ac jakarta selatan', 'service ac jakarta selatan', 'sewa ac standing', 'sewa ac standing', 'rental ac standing floor', 'ac event pabrik', 'ac tenda roder']
+tags: ['ac jakarta selatan', 'service ac jakarta selatan', 'sewa ac standing', 'sewa ac standing', 'rental ac standing floor', 'ac event pabrik', 'ac tenda roder', 'jasa sewa ac standing floor', 'harga rental ac standing 5 pk', 'sewa ac event pabrik', 'vendor sewa ac terdekat']
 heroImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -122,3 +122,22 @@ Optimalkan sistem pendingin di fasilitas gedung dan pabrik Anda di wilayah **Jak
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Sewa AC Standing Floor & Harga Rental Harian/Bulanan
+
+Butuh **jasa sewa AC standing floor 5 PK & 10 PK** untuk event, tenda roder, pameran, atau backup pendinginan pabrik? **Sentra AC** menyediakan **layanan rental AC standing** siap kirim cepat lengkap dengan kabel power, pipa drain, dan teknisi standby.
+
+- **Sewa AC Standing 3 PK, 5 PK & 10 PK**: Unit terawat, dingin maksimal, siap pakai untuk kebutuhan harian, mingguan, maupun bulanan.
+- **Paket Rental AC Event & Pabrik Terima Beres**: Sudah termasuk pengiriman armada, bongkar pasang, dan pengecekan panel listrik.
+- **Harga Sewa AC Standing Kompetitif**: Penawaran khusus untuk penyewaan jumlah banyak atau kontrak operasional jangka panjang.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga sewa AC standing floor 5 PK dan 10 PK per hari?**
+Harga rental AC standing bervariasi sesuai kapasitas PK, jumlah unit, durasi sewa, dan lokasi pengiriman. Hubungi tim Sentra AC untuk mendapatkan daftar harga terbaru dan ketersediaan stok.
+
+**Apakah harga sewa AC standing sudah termasuk pemasangan dan kabel?**
+Ya, paket sewa sudah mencakup pengiriman, instalasi unit, kabel power standar, dan pembuangan air kondensasi agar lokasi tetap rapi dan kering.

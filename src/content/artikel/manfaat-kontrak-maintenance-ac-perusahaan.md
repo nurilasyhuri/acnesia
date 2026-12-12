@@ -9,6 +9,10 @@ tags:
   - 'biaya perawatan ac kantor'
   - 'manajemen fasilitas b2b'
   - 'sla servis ac'
+  - 'jasa pasang ac kantor'
+  - 'kontraktor ac industri'
+  - 'harga pengadaan ac komersial'
+  - 'jasa service ac b2b'
 heroImage: '/images/services/manfaat-kontrak-maintenance.webp'
 featured: true
 ---
@@ -37,3 +41,22 @@ Menerapkan **Kontrak Maintenance AC Berkala** bersama mitra spesialis seperti Se
 1. **Menghilangkan Biaya Penggantian Kompresor yang Mahal:** Kompresor adalah komponen paling mahal pada sistem AC (mencapai 60-70% harga unit baru). Melalui pemeriksaan ampere motor dan tekanan freon rutin, kompresor terlindung dari risiko terbakar akibat *overheating* atau kekurangan pelumasan oli.
 2. **Penghematan Beban Daya Listrik (*Electricity Bill*):** Debu yang menyumbat kondensor dapat menaikkan konsumsi energi hingga 20-30%. Menjaga kebersihan sirip pendingin secara teratur langsung tercermin pada penurunan tagihan listrik bulanan gedung.
 3. **Kemudahan Audit & Tata Kelola Keuangan:** Manajemen memiliki dokumen kontrak legal yang jelas, jadwal kunjungan terjadwal di kalender, serta satu rekening vendor resmi yang memudahkan proses pembukuan keuangan perusahaan.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

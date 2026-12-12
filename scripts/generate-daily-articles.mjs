@@ -2,6 +2,184 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "ducting|bjls|pir|central",
+    "tags": [
+      "jasa pembuatan ducting ac",
+      "kontraktor ducting bjls",
+      "harga pasang ducting per m2",
+      "jasa fabrikasi ducting pabrik"
+    ],
+    "h2": "Jasa Pembuatan Ducting, Instalasi & Harga AC Central Industri",
+    "intro": "Membutuhkan **jasa pembuatan ducting BJLS/PIR**, **jasa fabrikasi ducting AC central**, atau **kontraktor HVAC pabrik** yang presisi dan bergaransi? **Sentra AC** melayani pengadaan material, instalasi ducting, hingga uji balancing airflow untuk gedung, pabrik, dan gudang di seluruh Indonesia.",
+    "bullets": [
+      "**Jasa Pembuatan & Fabrikasi Ducting BJLS/PIR**: Fabrikasi presisi sesuai gambar kerja shop drawing dan standar SMACNA.",
+      "**Kontraktor Instalasi AC Central & Split Duct**: Pengerjaan rapi oleh teknisi bersertifikat K3 lengkap dengan isolasi thermal.",
+      "**Estimasi Harga Pasang Ducting Transparan**: Perhitungan RAB per m² jelas, tersedia opsi survey lokasi dan penawaran resmi B2B."
+    ],
+    "faqQ1": "Berapa estimasi harga jasa pembuatan dan pasang ducting AC per m²?",
+    "faqA1": "Harga jasa pembuatan ducting BJLS atau PIR tergantung ketebalan pelat, dimensi, lapisan isolasi, dan ketinggian pemasangan. Tim Sentra AC menyediakan survey lokasi dan RAB rinci sesuai spesifikasi proyek.",
+    "faqQ2": "Apakah Sentra AC melayani kontrak pengadaan dan instalasi ducting pabrik di luar Jabodetabek?",
+    "faqA2": "Ya, kami melayani jasa kontraktor ducting dan AC central untuk kawasan industri di Jabodetabek, Jawa Barat, Jawa Tengah, Jawa Timur, Sumatera, Kalimantan, hingga Sulawesi."
+  },
+  {
+    "pattern": "chiller",
+    "tags": [
+      "jasa service chiller industri",
+      "kontraktor ac chiller",
+      "harga perawatan chiller",
+      "jasa overhaul chiller pabrik"
+    ],
+    "h2": "Jasa Service, Overhaul & Pengadaan AC Chiller Industri",
+    "intro": "Sedang mencari **jasa service chiller industri**, **kontraktor pengadaan chiller pabrik**, atau **jasa maintenance chiller berkala**? **Sentra AC** siap menangani perbaikan, overhaul kompresor, descaling kondensor, hingga pengadaan unit water-cooled & air-cooled chiller.",
+    "bullets": [
+      "**Jasa Service & Overhaul Chiller**: Penanganan trobleshooting alarm, kebocoran refrigerant, hingga penggantian spare part OEM.",
+      "**Kontrak Maintenance Chiller Gedung & Pabrik**: Jadwal preventive maintenance rutin untuk mencegah downtime produksi.",
+      "**Pengadaan & Pemasangan Unit Chiller Baru**: Lengkap dengan sistem pemipaan chilled water, pompa, dan cooling tower."
+    ],
+    "faqQ1": "Berapa biaya jasa service dan maintenance AC chiller industri?",
+    "faqA1": "Biaya service chiller ditentukan oleh kapasitas TR/PK, jenis chiller (air-cooled atau water-cooled), serta lingkup pekerjaan seperti chemical cleaning atau overhaul. Konsultasikan kapasitas unit Anda untuk mendapatkan penawaran resmi.",
+    "faqQ2": "Apakah tersedia kontrak perawatan chiller tahunan untuk pabrik dan rumah sakit?",
+    "faqA2": "Tersedia kontrak SLA maintenance bulanan dan tahunan dengan respon teknisi cepat, laporan parameter kerja lengkap, dan garansi pengerjaan."
+  },
+  {
+    "pattern": "vrv|vrf",
+    "tags": [
+      "jasa pasang ac vrv vrf",
+      "kontraktor ac vrf gedung",
+      "harga pengadaan ac vrv",
+      "jasa service ac vrf"
+    ],
+    "h2": "Kontraktor Pemasangan, Pengadaan & Jasa Service AC VRV / VRF",
+    "intro": "Percayakan kebutuhan **jasa pasang AC VRV/VRF**, **pengadaan AC gedung bertingkat**, dan **jasa service AC VRF** kepada **Sentra AC**. Kami menangani perancangan beban pendinginan, instalasi pipa tembaga & refnet joint, hingga commissioning sistem.",
+    "bullets": [
+      "**Pengadaan & Jasa Pasang AC VRV / VRF Resmi**: Unit bergaransi resmi dengan instalasi pipa tembaga standar pabrik dan uji tekan nitrogen.",
+      "**Jasa Service & Cuci Chemical AC VRV/VRF**: Diagnosis error code akurat menggunakan PCB checker dan manifold digital.",
+      "**RAB & Harga Pengadaan AC Gedung Transparan**: Cocok untuk proyek perkantoran, hotel, rumah sakit, dan kampus."
+    ],
+    "faqQ1": "Berapa harga pengadaan dan jasa pemasangan AC VRV/VRF untuk gedung kantor?",
+    "faqA1": "Harga paket pengadaan dan pasang AC VRV/VRF bergantung pada total kapasitas HP outdoor, jumlah indoor, dan panjang jalur pipa. Kami menyusun kalkulasi BTU dan RAB detail setelah survey atau review denah MEP.",
+    "faqQ2": "Apakah Sentra AC menyediakan garansi instalasi sistem VRV/VRF?",
+    "faqA2": "Ya, setiap pemasangan disertai garansi instalasi, hasil uji vakum <500 micron, dan dukungan purnajual kontrak preventive maintenance."
+  },
+  {
+    "pattern": "sewa|standing|rental|event",
+    "tags": [
+      "jasa sewa ac standing floor",
+      "harga rental ac standing 5 pk",
+      "sewa ac event pabrik",
+      "vendor sewa ac terdekat"
+    ],
+    "h2": "Jasa Sewa AC Standing Floor & Harga Rental Harian/Bulanan",
+    "intro": "Butuh **jasa sewa AC standing floor 5 PK & 10 PK** untuk event, tenda roder, pameran, atau backup pendinginan pabrik? **Sentra AC** menyediakan **layanan rental AC standing** siap kirim cepat lengkap dengan kabel power, pipa drain, dan teknisi standby.",
+    "bullets": [
+      "**Sewa AC Standing 3 PK, 5 PK & 10 PK**: Unit terawat, dingin maksimal, siap pakai untuk kebutuhan harian, mingguan, maupun bulanan.",
+      "**Paket Rental AC Event & Pabrik Terima Beres**: Sudah termasuk pengiriman armada, bongkar pasang, dan pengecekan panel listrik.",
+      "**Harga Sewa AC Standing Kompetitif**: Penawaran khusus untuk penyewaan jumlah banyak atau kontrak operasional jangka panjang."
+    ],
+    "faqQ1": "Berapa harga sewa AC standing floor 5 PK dan 10 PK per hari?",
+    "faqA1": "Harga rental AC standing bervariasi sesuai kapasitas PK, jumlah unit, durasi sewa, dan lokasi pengiriman. Hubungi tim Sentra AC untuk mendapatkan daftar harga terbaru dan ketersediaan stok.",
+    "faqQ2": "Apakah harga sewa AC standing sudah termasuk pemasangan dan kabel?",
+    "faqA2": "Ya, paket sewa sudah mencakup pengiriman, instalasi unit, kabel power standar, dan pembuangan air kondensasi agar lokasi tetap rapi dan kering."
+  },
+  {
+    "pattern": "bekas|second|jual beli",
+    "tags": [
+      "jual beli ac bekas kantor",
+      "terima bongkar ac gedung",
+      "harga jual ac bekas borongan",
+      "jasa lelang ac kantor"
+    ],
+    "h2": "Jasa Jual Beli AC Bekas Kantor, Borongan & Bongkar Gedung",
+    "intro": "Ingin menjual unit lama atau mencari **jasa jual beli AC bekas kantor** dalam jumlah borongan? **Sentra AC** melayani **pembelian AC bekas gedung**, bongkar pasang relokasi, hingga pengadaan unit rekondisi bergaransi dengan proses penilaian cepat.",
+    "bullets": [
+      "**Terima Beli AC Bekas Borongan & Lelang Kantor**: Melayani AC Split, Cassette, Standing Floor, VRV/VRF, hingga Chiller.",
+      "**Jasa Bongkar AC Gedung Rapi & Aman**: Tim teknisi berpengalaman dengan SOP K3 untuk relokasi atau renovasi gedung.",
+      "**Penawaran Harga Beli Kompetitif**: Survey unit cepat di lokasi dengan pembayaran transparan dan berita acara resmi."
+    ],
+    "faqQ1": "Jenis AC bekas apa saja yang dibeli oleh Sentra AC?",
+    "faqA1": "Kami menerima jual beli AC bekas kantor, pabrik, hotel, dan gudang mulai dari tipe Split, Cassette, Standing Floor, Split Duct, VRV/VRF, hingga Chiller dalam kondisi hidup maupun rusak.",
+    "faqQ2": "Apakah bisa sekalian jasa bongkar dan angkut unit di lokasi?",
+    "faqA2": "Bisa. Tim kami menangani proses pump-down freon, pembongkaran rapi, hingga pengangkutan unit dari lokasi proyek Anda."
+  },
+  {
+    "pattern": "cassette|split|kantor|pengadaan|pasang|service|cuci|maintenance|pk|inverter|precision|server",
+    "tags": [
+      "jasa pasang ac kantor",
+      "kontraktor ac industri",
+      "harga pengadaan ac komersial",
+      "jasa service ac b2b"
+    ],
+    "h2": "Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B",
+    "intro": "Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.",
+    "bullets": [
+      "**Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.",
+      "**Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.",
+      "**Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis."
+    ],
+    "faqQ1": "Berapa estimasi harga pengadaan dan jasa pasang AC kantor?",
+    "faqA1": "Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.",
+    "faqQ2": "Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?",
+    "faqA2": "Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -378,7 +556,7 @@ export function generateDailyArticles(count = 1) {
   for (const item of toPublish) {
     const filePath = path.join(artikelDir, `${item.slug}.md`);
     const content = renderArticleMarkdown(item, formattedDate);
-    fs.writeFileSync(filePath, content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(content, item.slug), 'utf8');
     console.log(`[ARTICLE-GENERATOR] Published new article: ${filePath}`);
     generatedFiles.push(filePath);
   }

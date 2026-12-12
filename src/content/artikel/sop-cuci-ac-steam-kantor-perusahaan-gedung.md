@@ -10,6 +10,10 @@ tags:
   - 'cuci ac steam gedung'
   - 'preventive maintenance ac'
   - 'perawatan ac berkala'
+  - 'jasa sewa ac standing floor'
+  - 'harga rental ac standing 5 pk'
+  - 'sewa ac event pabrik'
+  - 'vendor sewa ac terdekat'
 heroImage: '/images/services/preventive-maintenance-ac.webp'
 featured: false
 ---
@@ -55,3 +59,22 @@ Jika pencucian dilakukan oleh teknisi yang kurang berpengalaman tanpa membuka da
 Mengatur jadwal cuci untuk 10, 30, atau 100 unit AC kantor secara manual setiap 2–3 bulan tentu menyita waktu staf *General Affair*. Dengan bergabung dalam program **[Kontrak Maintenance AC Perusahaan & Instansi](/layanan/kontrak-maintenance-ac/)**, seluruh jadwal pencucian berkala dikelola otomatis oleh sistem kami lengkap dengan laporan *maintenance sheet* per unit dan tagihan bulanan/triwulanan berfaktur pajak.
 
 Hubungi kami melalui **[Halaman Kontak & Penawaran B2B](/kontak/)** untuk mendapatkan daftar harga paket cuci AC kantor di wilayah Malang Raya dan Jawa Timur.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Sewa AC Standing Floor & Harga Rental Harian/Bulanan
+
+Butuh **jasa sewa AC standing floor 5 PK & 10 PK** untuk event, tenda roder, pameran, atau backup pendinginan pabrik? **Sentra AC** menyediakan **layanan rental AC standing** siap kirim cepat lengkap dengan kabel power, pipa drain, dan teknisi standby.
+
+- **Sewa AC Standing 3 PK, 5 PK & 10 PK**: Unit terawat, dingin maksimal, siap pakai untuk kebutuhan harian, mingguan, maupun bulanan.
+- **Paket Rental AC Event & Pabrik Terima Beres**: Sudah termasuk pengiriman armada, bongkar pasang, dan pengecekan panel listrik.
+- **Harga Sewa AC Standing Kompetitif**: Penawaran khusus untuk penyewaan jumlah banyak atau kontrak operasional jangka panjang.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga sewa AC standing floor 5 PK dan 10 PK per hari?**
+Harga rental AC standing bervariasi sesuai kapasitas PK, jumlah unit, durasi sewa, dan lokasi pengiriman. Hubungi tim Sentra AC untuk mendapatkan daftar harga terbaru dan ketersediaan stok.
+
+**Apakah harga sewa AC standing sudah termasuk pemasangan dan kabel?**
+Ya, paket sewa sudah mencakup pengiriman, instalasi unit, kabel power standar, dan pembuangan air kondensasi agar lokasi tetap rapi dan kering.

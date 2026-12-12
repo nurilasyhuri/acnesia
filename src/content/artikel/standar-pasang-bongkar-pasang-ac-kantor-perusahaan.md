@@ -10,6 +10,9 @@ tags:
   - 'instalasi ac perusahaan'
   - 'relokasi ac gedung'
   - 'pasang ac wajib vakum'
+  - 'kontraktor ac industri'
+  - 'harga pengadaan ac komersial'
+  - 'jasa service ac b2b'
 heroImage: '/images/services/instalasi-ac-profesional.webp'
 featured: false
 ---
@@ -50,3 +53,22 @@ Tim teknisi Sentra AC menjalankan tahapan relokasi berstandar aman:
 3. **Instalasi Ulang & Vakum di Lokasi Baru:** Memasang kembali unit di titik baru, menyambung pipa tembaga, melakukan pemvakuman jalur pipa, membuka kembali katup freon, serta menguji suhu dingin dan arus Ampere.
 
 Ingin menjadwalkan survey jalur pemipaan untuk pemasangan AC baru atau relokasi AC kantor Anda di Malang Raya? Konsultasikan langsung bersama tim teknis kami di halaman **[Kontak & Permintaan Survey Gratis](/kontak/)**.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

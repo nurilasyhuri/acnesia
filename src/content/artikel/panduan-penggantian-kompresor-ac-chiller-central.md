@@ -4,7 +4,7 @@ description: 'SOP teknis penggantian kompresor scroll, screw, dan semi-hermetic 
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Service & Maintenance'
-tags: ['AC Sentral', 'Chiller Gedung', 'Ganti Kompresor', 'Flushing Pipa', 'HVAC Engineer']
+tags: ['AC Sentral', 'Chiller Gedung', 'Ganti Kompresor', 'Flushing Pipa', 'HVAC Engineer', 'jasa pembuatan ducting ac', 'kontraktor ducting bjls', 'harga pasang ducting per m2', 'jasa fabrikasi ducting pabrik']
 heroImage: '/images/services/kontrak-maintenance.webp'
 featured: false
 ---
@@ -62,3 +62,22 @@ Tangani kerusakan sistem pendingin sentral Anda bersama teknisi spesialis berser
 
 - **Hotline Emergency HVAC:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Sentra%20AC,%20saya%20butuh%20teknisi%20ganti%20kompresor%20chiller)
 - **Halaman Terkait:** [Layanan Service & Maintenance](/layanan/) | [Pengadaan Unit](/pengadaan-ac/) | [Hubungi Kami](/kontak/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pembuatan Ducting, Instalasi & Harga AC Central Industri
+
+Membutuhkan **jasa pembuatan ducting BJLS/PIR**, **jasa fabrikasi ducting AC central**, atau **kontraktor HVAC pabrik** yang presisi dan bergaransi? **Sentra AC** melayani pengadaan material, instalasi ducting, hingga uji balancing airflow untuk gedung, pabrik, dan gudang di seluruh Indonesia.
+
+- **Jasa Pembuatan & Fabrikasi Ducting BJLS/PIR**: Fabrikasi presisi sesuai gambar kerja shop drawing dan standar SMACNA.
+- **Kontraktor Instalasi AC Central & Split Duct**: Pengerjaan rapi oleh teknisi bersertifikat K3 lengkap dengan isolasi thermal.
+- **Estimasi Harga Pasang Ducting Transparan**: Perhitungan RAB per m² jelas, tersedia opsi survey lokasi dan penawaran resmi B2B.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga jasa pembuatan dan pasang ducting AC per m²?**
+Harga jasa pembuatan ducting BJLS atau PIR tergantung ketebalan pelat, dimensi, lapisan isolasi, dan ketinggian pemasangan. Tim Sentra AC menyediakan survey lokasi dan RAB rinci sesuai spesifikasi proyek.
+
+**Apakah Sentra AC melayani kontrak pengadaan dan instalasi ducting pabrik di luar Jabodetabek?**
+Ya, kami melayani jasa kontraktor ducting dan AC central untuk kawasan industri di Jabodetabek, Jawa Barat, Jawa Tengah, Jawa Timur, Sumatera, Kalimantan, hingga Sulawesi.

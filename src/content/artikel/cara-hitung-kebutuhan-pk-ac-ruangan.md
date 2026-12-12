@@ -9,6 +9,10 @@ tags:
   - 'btu pendingin ruangan'
   - 'ac kantor hemat listrik'
   - 'kapasitas ac ruangan'
+  - 'jasa pasang ac kantor'
+  - 'kontraktor ac industri'
+  - 'harga pengadaan ac komersial'
+  - 'jasa service ac b2b'
 heroImage: '/images/services/hitung-pk-ac-kantor.webp'
 featured: true
 ---
@@ -63,3 +67,22 @@ Dari perhitungan di atas, memasang AC 1.5 PK (12.000 BTU/h) jelas tidak akan cuk
 ### Konsultasikan Denah Ruang Kantor Anda Bersama Sentra AC
 
 Jika gedung kantor Anda memiliki ketinggian plafon khusus (*void ceiling*), dinding kaca barat yang terik, atau kebutuhan zonasi khusus, tim engineering Sentra AC siap membantu melakukan survey lokasi dan perhitungan beban kalor komprehensif tanpa biaya komitmen awal.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
+
+Mencari **kontraktor AC komersial**, **jasa pasang AC kantor**, atau **supplier pengadaan AC industri** bergaransi resmi? **Sentra AC** membantu perusahaan mulai dari perhitungan kapasitas PK/BTU, pengadaan unit baru, instalasi rapi, hingga kontrak perawatan berkala.
+
+- **Pengadaan & Jasa Pasang AC Split, Cassette & Precision**: Produk resmi hemat listrik dengan standar instalasi pipa dan vakum ketat.
+- **Jasa Service, Cuci & Kontrak Maintenance AC Kantor**: Menjaga performa dingin optimal dan menekan tagihan listrik operasional.
+- **Konsultasi & Penawaran Harga Proyek B2B**: Dilengkapi faktur pajak, jadwal kerja fleksibel, dan garansi pekerjaan tertulis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pengadaan dan jasa pasang AC kantor?**
+Harga tergantung tipe unit (Split, Cassette, Standing, atau VRV), kapasitas PK, merek, serta kebutuhan material instalasi. Sentra AC siap membuatkan RAB lengkap setelah survey lokasi.
+
+**Apakah Sentra AC melayani kontrak maintenance AC rutin untuk perusahaan?**
+Ya, kami melayani kontrak perawatan berkala bulanan dan triwulanan untuk gedung perkantoran, pabrik, klinik, dan gudang dengan laporan inspeksi per unit.

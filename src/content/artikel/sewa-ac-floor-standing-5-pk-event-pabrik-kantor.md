@@ -4,7 +4,7 @@ description: 'Layanan sewa rental AC floor standing 5 PK dan 10 PK untuk acara p
 publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Sewa AC'
-tags: ['Sewa AC Standing', 'Rental AC 5 PK', 'AC Event', 'AC Pabrik', 'Sentra AC']
+tags: ['Sewa AC Standing', 'Rental AC 5 PK', 'AC Event', 'AC Pabrik', 'Sentra AC', 'jasa sewa ac standing floor', 'harga rental ac standing 5 pk', 'sewa ac event pabrik', 'vendor sewa ac terdekat']
 heroImage: '/images/products/ac-standing.webp'
 featured: true
 ---
@@ -67,3 +67,22 @@ Dapatkan penawaran sewa rental AC profesional dengan kondisi unit bersih, dingin
 
 - **WhatsApp Konsultasi:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Sentra%20AC,%20saya%20ingin%20sewa%20rental%20AC%20standing)
 - **Halaman Terkait:** [Layanan Sewa AC Standing](/sewa-ac/) | [Pengadaan AC Baru & Bekas](/pengadaan-ac/) | [Hubungi Kami](/kontak/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Sewa AC Standing Floor & Harga Rental Harian/Bulanan
+
+Butuh **jasa sewa AC standing floor 5 PK & 10 PK** untuk event, tenda roder, pameran, atau backup pendinginan pabrik? **Sentra AC** menyediakan **layanan rental AC standing** siap kirim cepat lengkap dengan kabel power, pipa drain, dan teknisi standby.
+
+- **Sewa AC Standing 3 PK, 5 PK & 10 PK**: Unit terawat, dingin maksimal, siap pakai untuk kebutuhan harian, mingguan, maupun bulanan.
+- **Paket Rental AC Event & Pabrik Terima Beres**: Sudah termasuk pengiriman armada, bongkar pasang, dan pengecekan panel listrik.
+- **Harga Sewa AC Standing Kompetitif**: Penawaran khusus untuk penyewaan jumlah banyak atau kontrak operasional jangka panjang.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga sewa AC standing floor 5 PK dan 10 PK per hari?**
+Harga rental AC standing bervariasi sesuai kapasitas PK, jumlah unit, durasi sewa, dan lokasi pengiriman. Hubungi tim Sentra AC untuk mendapatkan daftar harga terbaru dan ketersediaan stok.
+
+**Apakah harga sewa AC standing sudah termasuk pemasangan dan kabel?**
+Ya, paket sewa sudah mencakup pengiriman, instalasi unit, kabel power standar, dan pembuangan air kondensasi agar lokasi tetap rapi dan kering.

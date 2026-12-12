@@ -4,7 +4,7 @@ description: 'Layanan jual beli ac bekas kantor profesional di Karawang, Jawa Ba
 publishDate: '27 November 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'paket-jasa'
-tags: ['ac karawang', 'service ac karawang', 'jual beli ac bekas kantor', 'beli ac bekas borongan', 'tukar tambah ac kantor', 'lelang ac kantor', 'ac second bergaransi']
+tags: ['ac karawang', 'service ac karawang', 'jual beli ac bekas kantor', 'beli ac bekas borongan', 'tukar tambah ac kantor', 'lelang ac kantor', 'ac second bergaransi', 'terima bongkar ac gedung', 'harga jual ac bekas borongan', 'jasa lelang ac kantor']
 heroImage: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -122,3 +122,22 @@ Optimalkan sistem pendingin di fasilitas gedung dan pabrik Anda di wilayah **Kar
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Jual Beli AC Bekas Kantor, Borongan & Bongkar Gedung
+
+Ingin menjual unit lama atau mencari **jasa jual beli AC bekas kantor** dalam jumlah borongan? **Sentra AC** melayani **pembelian AC bekas gedung**, bongkar pasang relokasi, hingga pengadaan unit rekondisi bergaransi dengan proses penilaian cepat.
+
+- **Terima Beli AC Bekas Borongan & Lelang Kantor**: Melayani AC Split, Cassette, Standing Floor, VRV/VRF, hingga Chiller.
+- **Jasa Bongkar AC Gedung Rapi & Aman**: Tim teknisi berpengalaman dengan SOP K3 untuk relokasi atau renovasi gedung.
+- **Penawaran Harga Beli Kompetitif**: Survey unit cepat di lokasi dengan pembayaran transparan dan berita acara resmi.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Jenis AC bekas apa saja yang dibeli oleh Sentra AC?**
+Kami menerima jual beli AC bekas kantor, pabrik, hotel, dan gudang mulai dari tipe Split, Cassette, Standing Floor, Split Duct, VRV/VRF, hingga Chiller dalam kondisi hidup maupun rusak.
+
+**Apakah bisa sekalian jasa bongkar dan angkut unit di lokasi?**
+Bisa. Tim kami menangani proses pump-down freon, pembongkaran rapi, hingga pengangkutan unit dari lokasi proyek Anda.
