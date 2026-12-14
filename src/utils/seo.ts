@@ -70,6 +70,7 @@ export function getLocalBusinessSchema() {
             { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'AC Cassette 4-Way Plafon 2 PK - 5 PK' } },
             { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'AC Floor Standing 3 PK - 5 PK Komersial' } },
             { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'AC Ceiling Ducted Central Gedung & Kantor' } },
+            { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'Exhaust Fan & Cone Fan Industri 36 Inch - 50 Inch Pabrik, Gudang, Kandang & Greenhouse' } },
           ],
         },
         {
@@ -136,8 +137,8 @@ export interface ProductSchemaInput {
   stockStatus?: string;
   variants?: Array<{
     name: string;
-    price: number;
-    priceDisplay: string;
+    price?: number;
+    priceDisplay?: string;
     sku?: string;
     unit?: string;
   }>;
@@ -174,17 +175,25 @@ export function getProductSchema(product: ProductSchemaInput) {
   };
 
   let offers: Record<string, any>;
+  const availability =
+    product.stockStatus === 'po'
+      ? 'https://schema.org/PreOrder'
+      : product.stockStatus === 'hubungi-kami'
+        ? 'https://schema.org/LimitedAvailability'
+        : 'https://schema.org/InStock';
 
   if (product.variants && product.variants.length > 1) {
-    const prices = product.variants.map((v) => v.price).filter((p) => p > 0);
-    const lowPrice = prices.length > 0 ? Math.min(...prices) : (product.price || 0);
-    const highPrice = prices.length > 0 ? Math.max(...prices) : (product.price || 0);
+    const prices = product.variants
+      .map((v) => v.price || 0)
+      .filter((p) => p > 0);
+    const hasNumericPrice = prices.length > 0;
+    const lowPrice = hasNumericPrice ? Math.min(...prices) : (product.price || 0);
+    const highPrice = hasNumericPrice ? Math.max(...prices) : (product.price || 0);
 
     offers = {
       '@type': 'AggregateOffer',
       priceCurrency: 'IDR',
-      lowPrice: String(lowPrice),
-      highPrice: String(highPrice),
+      ...(lowPrice > 0 ? { lowPrice: String(lowPrice), highPrice: String(highPrice) } : {}),
       offerCount: String(product.variants.length),
       priceValidUntil: '2027-12-31',
       url: productUrl,
@@ -192,10 +201,10 @@ export function getProductSchema(product: ProductSchemaInput) {
         '@type': 'Offer',
         name: `${product.title} - ${v.name}`,
         priceCurrency: 'IDR',
-        price: String(v.price),
+        ...(v.price && v.price > 0 ? { price: String(v.price) } : {}),
         sku: v.sku || product.sku,
         priceValidUntil: '2027-12-31',
-        availability: product.stockStatus === 'po' ? 'https://schema.org/PreOrder' : product.stockStatus === 'hubungi-kami' ? 'https://schema.org/LimitedAvailability' : 'https://schema.org/InStock',
+        availability,
         itemCondition: 'https://schema.org/NewCondition',
         url: productUrl,
         seller: {
@@ -212,10 +221,10 @@ export function getProductSchema(product: ProductSchemaInput) {
     offers = {
       '@type': 'Offer',
       priceCurrency: 'IDR',
-      price: String(effectivePrice),
+      ...(effectivePrice > 0 ? { price: String(effectivePrice) } : {}),
       sku: product.sku || product.variants?.[0]?.sku,
       priceValidUntil: '2027-12-31',
-      availability: product.stockStatus === 'po' ? 'https://schema.org/PreOrder' : product.stockStatus === 'hubungi-kami' ? 'https://schema.org/LimitedAvailability' : 'https://schema.org/InStock',
+      availability,
       itemCondition: 'https://schema.org/NewCondition',
       url: productUrl,
       seller: {

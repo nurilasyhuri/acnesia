@@ -5,7 +5,7 @@ const produkCollection = defineCollection({
   schema: () => z.object({
     title: z.string(),
     description: z.string(),
-    category: z.enum(['ac-split', 'ac-cassette', 'ac-floor-standing', 'ac-commercial', 'paket-jasa']),
+    category: z.enum(['ac-split', 'ac-cassette', 'ac-floor-standing', 'ac-commercial', 'ventilasi-industri', 'paket-jasa']),
     condition: z.enum(['Unit Baru', 'Second Rekondisi', 'Paket Jasa', 'Sewa Unit']).default('Unit Baru'),
     capacity: z.string().optional(),
     brand: z.string().optional(),
@@ -19,10 +19,16 @@ const produkCollection = defineCollection({
     orderPriority: z.number().default(99),
     variants: z.array(z.object({
       name: z.string(),
-      price: z.number(),
-      priceDisplay: z.string(),
+      price: z.number().optional(),
+      priceDisplay: z.string().optional(),
       sku: z.string().optional(),
       unit: z.string().optional(),
+    })).optional(),
+    seoTitle: z.string().optional(),
+    seoKeywords: z.array(z.string()).optional(),
+    faqs: z.array(z.object({
+      question: z.string(),
+      answer: z.string(),
     })).optional(),
   }),
 });

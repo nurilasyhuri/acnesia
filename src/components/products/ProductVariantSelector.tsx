@@ -2,8 +2,8 @@ import { useState } from 'preact/hooks';
 
 export interface ProductVariant {
   name: string;
-  price: number;
-  priceDisplay: string;
+  price?: number;
+  priceDisplay?: string;
   sku?: string;
   unit?: string;
 }
@@ -34,8 +34,8 @@ export default function ProductVariantSelector({
   const hasVariants = variants && variants.length > 0;
   const currentVariant = hasVariants ? variants[selectedIdx] : null;
 
-  const currentPrice = currentVariant ? currentVariant.price : basePrice;
-  const currentPriceDisplay = currentVariant ? currentVariant.priceDisplay : basePriceDisplay;
+  const currentPrice = currentVariant?.price ?? basePrice;
+  const currentPriceDisplay = currentVariant?.priceDisplay || basePriceDisplay;
   const currentUnit = currentVariant?.unit || 'unit';
 
   const handleQtyChange = (delta: number) => {
@@ -67,7 +67,7 @@ export default function ProductVariantSelector({
         <div class="space-y-2.5">
           <div class="flex items-center justify-between text-xs">
             <span class="font-semibold text-slate-900">
-              Pilihan Kapasitas PK
+              Pilihan Varian / Kapasitas
             </span>
             <span class="text-slate-600 font-medium">
               {currentVariant?.name}
@@ -92,14 +92,16 @@ export default function ProductVariantSelector({
                     {variant.name}
                   </span>
 
-                  <div class="mt-2 flex items-baseline justify-between pt-2 border-t border-slate-100">
-                    <span class={`font-bold text-xs ${isSelected ? 'text-[#c2410c]' : 'text-slate-900'}`}>
-                      {variant.priceDisplay}
-                    </span>
-                    {variant.unit && (
-                      <span class="text-[11px] text-slate-500 font-normal">/ {variant.unit}</span>
-                    )}
-                  </div>
+                  {variant.priceDisplay && (
+                    <div class="mt-2 flex items-baseline justify-between pt-2 border-t border-slate-100">
+                      <span class={`font-bold text-xs ${isSelected ? 'text-[#c2410c]' : 'text-slate-900'}`}>
+                        {variant.priceDisplay}
+                      </span>
+                      {variant.price && variant.price > 0 && variant.unit && (
+                        <span class="text-[11px] text-slate-500 font-normal">/ {variant.unit}</span>
+                      )}
+                    </div>
+                  )}
                 </button>
               );
             })}

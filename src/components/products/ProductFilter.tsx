@@ -2,8 +2,8 @@ import { useState, useMemo } from 'preact/hooks';
 
 export interface ProductVariantItem {
   name: string;
-  price: number;
-  priceDisplay: string;
+  price?: number;
+  priceDisplay?: string;
   sku?: string;
   unit?: string;
 }
@@ -34,6 +34,7 @@ const CATEGORY_TABS = [
   { id: 'ac-cassette', label: 'AC Cassette' },
   { id: 'ac-floor-standing', label: 'AC Standing' },
   { id: 'ac-commercial', label: 'AC Central' },
+  { id: 'ventilasi-industri', label: 'Ventilasi Industri' },
   { id: 'paket-jasa', label: 'Paket Jasa & Sewa' },
 ];
 
@@ -47,6 +48,8 @@ const formatCategoryLabel = (cat: string) => {
       return 'AC Floor Standing';
     case 'ac-commercial':
       return 'AC Ceiling & Duct';
+    case 'ventilasi-industri':
+      return 'Ventilasi Industri';
     case 'paket-jasa':
       return 'Paket Jasa & Sewa';
     default:
@@ -160,9 +163,9 @@ export default function ProductFilter({ initialProducts }: Props) {
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {filteredProducts.map((p) => {
             const firstVariant = p.variants && p.variants.length > 0 ? p.variants[0] : null;
-            const displayPrice = firstVariant
-              ? firstVariant.priceDisplay
-              : p.priceDisplay || 'Sesuai Penawaran SPH';
+            const numericPrice = firstVariant?.price || p.price || 0;
+            const displayPrice =
+              firstVariant?.priceDisplay || p.priceDisplay || 'Minta Penawaran SPH';
             const displayUnit = firstVariant?.unit || 'unit';
 
             return (
@@ -204,7 +207,9 @@ export default function ProductFilter({ initialProducts }: Props) {
                   <span class="text-sm font-bold text-slate-950">
                     {displayPrice}
                   </span>
-                  <span class="text-[11px] text-slate-500">/ {displayUnit}</span>
+                  {numericPrice > 0 && (
+                    <span class="text-[11px] text-slate-500">/ {displayUnit}</span>
+                  )}
                 </div>
               </a>
             );
