@@ -17,6 +17,10 @@ heroImage: '/images/services/ac-split-vs-cassette.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Pilih **AC Split Wall-Mounted (0,5–2 PK)** untuk ruang kerja tertutup berukuran kecil–menengah (≤ 36 m²) dengan anggaran instalasi hemat. Pilih **AC Cassette 4-Way (2–5 PK)** untuk ruang kantor *open-space*, ruang rapat besar, atau lobi berplafon gypsum karena hembusan 4 arah lebih merata, tampilan plafon rapi, dan efisiensi pendinginan lebih baik untuk ruangan luas.
+
 Saat merancang interior perkantoran baru atau merenovasi tata letak ruang kerja, salah satu dilema klasik yang sering dihadapi bagian General Affair (GA) dan arsitek interior adalah memilih antara **AC Split Wall Mounted** atau **AC Cassette 4-Way**. Keduanya memiliki keunggulan fungsional masing-masing tergantung pada ukuran ruangan, ketinggian plafon, dan alokasi anggaran perusahaan.
 
 Berikut adalah perbandingan mendalam berdasarkan parameter teknis dan operasional di lapangan.

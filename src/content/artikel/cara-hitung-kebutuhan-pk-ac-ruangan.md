@@ -17,6 +17,10 @@ heroImage: '/images/services/hitung-pk-ac-kantor.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Rumus cepat menghitung kebutuhan **PK AC ruangan kantor/gedung** adalah **(Panjang × Lebar × 500 BTU/jam)** untuk ruangan standar (atau **× 600–700 BTU/jam** untuk ruangan padat orang, banyak komputer, atau terkena sinar matahari langsung). Konversi acuan: **1 PK ≈ 9.000 BTU**, **1,5 PK ≈ 12.000 BTU**, **2 PK ≈ 18.000 BTU**, dan **5 PK ≈ 45.000 BTU**.
+
 Memilih kapasitas pendingin udara (AC) untuk ruangan kerja tidak boleh dilakukan hanya berdasarkan perkiraan kasar. Jika kapasitas PK (*Paardekracht* / daya kuda) terlalu kecil, kompresor AC akan terus-menerus berputar pada beban maksimal tanpa pernah beristirahat, menyebabkan pemborosan listrik dan kerusakan komponen kompresor dalam hitungan bulan. Sebaliknya, jika kapasitas terlalu besar, kelembapan ruangan menjadi tidak seimbang dan biaya pembelian awal (*investasi awal*) menjadi terlalu tinggi.
 
 Berikut adalah rumus standar teknik pendingin (*HVAC calculation*) yang digunakan oleh para engineer Sentra AC dalam menentukan kapasitas AC yang tepat.

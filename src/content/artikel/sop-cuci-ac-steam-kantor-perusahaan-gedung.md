@@ -18,6 +18,10 @@ heroImage: '/images/services/preventive-maintenance-ac.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> **SOP cuci AC steam kantor/gedung** mencakup: uji fungsi & cek Ampere awal → matikan MCB & pasang plastik pelindung (*service cover*) → semprot evaporator, blower, dan kondensor dengan tekanan air terukur (hindari PCB) → vakum/flushing saluran drainase → uji suhu hembusan (*delta-T* ideal 8°C–12°C) dan dokumentasi berita acara servis.
+
 **Ringkasan Penting untuk Pengelola Gedung & HR/GA:**
 - **Bukan Sekadar Bilas Filter:** Pencucian AC kantor berstandar profesional wajib mencakup penyemprotan bertekanan (*jet steam*) pada kisi-kisi evaporator, *cross-flow fan* (kipas blower), talang air belakang, saluran pipa drainase, hingga kondensor *outdoor*.
 - **Perlindungan Dokumen & Perangkat Kerja:** Teknisi Sentra AC menggunakan plastik terpal *heavy-duty* dan pelindung modul PCB sehingga meja kerja, komputer, serta dokumen kantor dijamin 100% aman dari cipratan air.

@@ -17,6 +17,10 @@ heroImage: '/images/services/manfaat-kontrak-maintenance.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> **Kontrak maintenance AC tahunan (*preventive maintenance*)** mengurangi risiko kerusakan kompresor mendadak hingga lebih dari separuh, menjaga tagihan listrik gedung tetap efisien, dan memastikan ketersediaan teknisi prioritas (*SLA respon cepat*) dengan biaya operasional bulanan yang terprediksi untuk anggaran GA/Facility Management.
+
 Bagi para manajer operasional dan tim General Affair (GA), mengelola perawatan fasilitas pendingin udara sering kali menjadi salah satu pos beban kerja yang paling menyita waktu dan tenaga. Mulai dari menanggapi komplain staf tentang AC yang menetes, mencari kontak teknisi panggilan dadakan, menegosiasikan harga perbaikan yang tidak konsisten, hingga mengurus berkas reimbursement kwitansi yang tercecer.
 
 Menerapkan **Kontrak Maintenance AC Berkala** bersama mitra spesialis seperti Sentra AC merupakan langkah strategis untuk memindahkan kerumitan tersebut menjadi sistem operasional yang rapi, transparan, dan terukur.

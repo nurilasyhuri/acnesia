@@ -18,6 +18,10 @@ heroImage: '/images/services/service-ac-kantor.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> **Jasa service AC perusahaan & gedung bergaransi** mencakup pembersihan evaporator/kondensor bertekanan terukur, pengecekan tekanan freon (R32/R410A), pemeriksaan arus listrik (Ampere) kompresor, serta pembersihan saluran drainase agar AC tidak bocor air. Untuk standar B2B, pastikan teknisi memberikan **berita acara pekerjaan, invoice resmi, dan garansi servis**.
+
 **Ringkasan Penting bagi Manajer Operasional & Gedung:**
 - **Diagnosa Berbasis Alat Ukur:** Penanganan AC tidak dingin wajib diawali pengukuran tekanan freon (*PSI*) dengan *manifold gauge* dan arus kerja kompresor (*Ampere*) dengan *clamp meter*—bukan langsung vonis tambah freon.
 - **larangan Tambah Freon Tanpa Cek Bocor:** Refrigeran (Freon R32/R410A) bekerja dalam siklus tertutup dan tidak akan habis kecuali ada kebocoran pada sambungan *flaring* atau sirip pipa.

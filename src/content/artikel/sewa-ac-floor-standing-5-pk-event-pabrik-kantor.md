@@ -9,6 +9,10 @@ heroImage: '/images/products/ac-standing.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Layanan **sewa AC Floor Standing 5 PK** siap pakai mencakup pengiriman, instalasi pipa & kabel power, pemasangan unit outdoor, hingga teknisi standby selama acara berlangsung. Satu unit 5 PK (≈ 45.000 BTU) mampu mendinginkan area **40–60 m²** secara cepat untuk rapat besar, gathering pabrik, hingga pameran.
+
 Kenyamanan termal di area berskala luas—seperti aula kantor pusat, tenda VIP peresmian proyek pabrik, ruang pameran *exhibition hall*, hingga area darurat saat sistem AC sentral gedung mengalami gangguan (*chiller shutdown*)—tidak bisa diselesaikan hanya dengan kipas angin biasa. Udara panas yang diproduksi oleh ratusan tamu undangan dan mesin display memerlukan kapasitas pendinginan instan berdaya tiup kuat.
 
 Solusi paling cepat dan efisien adalah menggunakan **[Sewa AC Floor Standing 5 PK & 10 PK](/sewa-ac/)**. Unit berdiri mandiri ini memiliki daya dorong udara (*air throw*) hingga belasan meter dan dapat dipasang secara fleksibel tanpa perlu membobol plafon gedung.

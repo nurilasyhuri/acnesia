@@ -17,6 +17,10 @@ heroImage: '/images/services/kapan-cuci-ac-kantor.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> **AC kantor dan ruang komersial** idealnya dicuci rutin setiap **2–3 bulan sekali** untuk jam operasional normal (8–10 jam/hari), atau **1 bulan sekali** untuk area berdebu tinggi, restoran, dan pabrik. Menunda cuci AC membuat evaporator tersumbat debu sehingga konsumsi listrik melonjak 15%–25% dan memicu kebocoran air dari talang drainase.
+
 Di banyak perusahaan, pendingin udara kantor sering kali dibiarkan beroperasi terus-menerus 8 hingga 12 jam sehari tanpa pernah disentuh, sampai akhirnya AC tersebut mulai meneteskan air ke meja komputer atau mendadak mengeluarkan bau apak yang mengganggu.
 
 Padahal, kotoran yang menumpuk pada sirip evaporator dan kipas blower bukan hanya membuat udara terasa tidak segar, melainkan juga memicu lonjakan konsumsi daya listrik bulanan dan memperpendek usia kompresor.
@@ -52,6 +56,15 @@ Jangan tunggu operasional kantor Anda lumpuh akibat AC yang mendadak mati total 
 
 <!-- buying-kw-v1 -->
 ---
+
+## Jadwal Rekomendasi Cuci AC Berdasarkan Jenis Ruangan
+
+| Jenis Ruangan / Operasional | Interval Cuci Ideal | Risiko Jika Terlambat |
+| --- | --- | --- |
+| Ruang Kantor Standar (8–10 jam/hari) | Setiap 2–3 bulan | Tagihan listrik naik 15%–25%, angin melemah |
+| Ruang Meeting / Lobi Ramai | Setiap 2 bulan | Bau apek & tetesan air kondensasi |
+| Pabrik / Gudang / Area Berdebu | Setiap 1 bulan | Evaporator beku (*icing*) & kompresor overheat |
+| Ruang Server (24 jam nonstop) | Inspeksi bulanan + cuci tiap 1–2 bulan | Suhu server naik & risiko *downtime* |
 
 ## Jasa Pemasangan, Pengadaan & Maintenance AC Komersial B2B
 

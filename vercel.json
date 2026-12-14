@@ -1,5 +1,149 @@
 {
-  "framework": "astro",
-  "buildCommand": "astro check && astro build",
-  "outputDirectory": "dist"
+  "redirects": [
+    {
+      "source": "/artikel/fabrikasi-ducting-bjls-pir-ac-central-pabrik-cikarang",
+      "destination": "/artikel/perhitungan-static-pressure-dimensi-ducting-ac-central-pabrik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/fabrikasi-ducting-bjls-pir-ac-central-pabrik-jakarta-barat",
+      "destination": "/artikel/perhitungan-static-pressure-dimensi-ducting-ac-central-pabrik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/fabrikasi-ducting-bjls-pir-ac-central-pabrik-jakarta-selatan",
+      "destination": "/artikel/perhitungan-static-pressure-dimensi-ducting-ac-central-pabrik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/fabrikasi-ducting-bjls-pir-ac-central-pabrik-karawang",
+      "destination": "/artikel/perhitungan-static-pressure-dimensi-ducting-ac-central-pabrik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-ac-presisi-pac-server-room-data-center-cikarang",
+      "destination": "/artikel/rekomendasi-ac-presisi-server-room-data-center/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-ac-presisi-pac-server-room-data-center-jakarta-barat",
+      "destination": "/artikel/rekomendasi-ac-presisi-server-room-data-center/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-ac-presisi-pac-server-room-data-center-jakarta-selatan",
+      "destination": "/artikel/rekomendasi-ac-presisi-server-room-data-center/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-ac-presisi-pac-server-room-data-center-karawang",
+      "destination": "/artikel/rekomendasi-ac-presisi-server-room-data-center/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor-cikarang",
+      "destination": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor-jakarta-barat",
+      "destination": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor-jakarta-selatan",
+      "destination": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor-karawang",
+      "destination": "/artikel/jual-beli-borongan-tukar-tambah-ac-bekas-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontrak-perawatan-rutin-ac-pabrik-dan-gedung-cikarang",
+      "destination": "/artikel/manfaat-kontrak-maintenance-ac-perusahaan/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontrak-perawatan-rutin-ac-pabrik-dan-gedung-jakarta-barat",
+      "destination": "/artikel/manfaat-kontrak-maintenance-ac-perusahaan/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontrak-perawatan-rutin-ac-pabrik-dan-gedung-jakarta-selatan",
+      "destination": "/artikel/manfaat-kontrak-maintenance-ac-perusahaan/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontrak-perawatan-rutin-ac-pabrik-dan-gedung-karawang",
+      "destination": "/artikel/manfaat-kontrak-maintenance-ac-perusahaan/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pengadaan-pasang-ac-cassette-inverter-kantor-cikarang",
+      "destination": "/artikel/panduan-pengadaan-jual-ac-perusahaan-kantor-b2b/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pengadaan-pasang-ac-cassette-inverter-kantor-jakarta-barat",
+      "destination": "/artikel/panduan-pengadaan-jual-ac-perusahaan-kantor-b2b/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pengadaan-pasang-ac-cassette-inverter-kantor-jakarta-selatan",
+      "destination": "/artikel/panduan-pengadaan-jual-ac-perusahaan-kantor-b2b/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pengadaan-pasang-ac-cassette-inverter-kantor-karawang",
+      "destination": "/artikel/panduan-pengadaan-jual-ac-perusahaan-kantor-b2b/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/service-maintenance-ac-vrv-vrf-gedung-kantor-cikarang",
+      "destination": "/artikel/perawatan-ac-vrv-vrf-gedung-bertingkat/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/service-maintenance-ac-vrv-vrf-gedung-kantor-jakarta-barat",
+      "destination": "/artikel/perawatan-ac-vrv-vrf-gedung-bertingkat/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/service-maintenance-ac-vrv-vrf-gedung-kantor-jakarta-selatan",
+      "destination": "/artikel/perawatan-ac-vrv-vrf-gedung-bertingkat/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/service-maintenance-ac-vrv-vrf-gedung-kantor-karawang",
+      "destination": "/artikel/perawatan-ac-vrv-vrf-gedung-bertingkat/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sewa-ac-standing-floor-event-pabrik-cikarang",
+      "destination": "/artikel/sewa-ac-floor-standing-5-pk-event-pabrik-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sewa-ac-standing-floor-event-pabrik-jakarta-barat",
+      "destination": "/artikel/sewa-ac-floor-standing-5-pk-event-pabrik-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sewa-ac-standing-floor-event-pabrik-jakarta-selatan",
+      "destination": "/artikel/sewa-ac-floor-standing-5-pk-event-pabrik-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sewa-ac-standing-floor-event-pabrik-jakarta-utara",
+      "destination": "/artikel/sewa-ac-floor-standing-5-pk-event-pabrik-kantor/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sewa-ac-standing-floor-event-pabrik-karawang",
+      "destination": "/artikel/sewa-ac-floor-standing-5-pk-event-pabrik-kantor/",
+      "permanent": true
+    }
+  ]
 }

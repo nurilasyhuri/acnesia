@@ -9,6 +9,10 @@ heroImage: '/images/services/kontrak-maintenance.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Penggantian **kompresor AC Chiller / Central** wajib diawali dengan **analisis penyebab kerusakan** (*burnout* elektrik, kekurangan oli, atau *liquid slugging*) dan **flushing sistem + penggantian filter drier** sebelum memasang kompresor baru. Melewati tahap *flushing* asam hasil *burnout* berisiko merusak kompresor pengganti dalam hitungan minggu.
+
 Kerusakan kompresor pada sistem pendingin AC sentral atau water-cooled chiller merupakan kejadian darurat (*critical breakdown*) yang memerlukan tindakan teknis berstandar tinggi. Saat kompresor terbakar (*burnout*), gas refrigerant dan oli pelumas terurai akibat suhu ekstrem, menghasilkan asam fluorida dan lumpur karbon hitam beracun yang mengalir mencemari seluruh jalur pipa evaporator dan kondensor.
 
 Jika teknisi hanya mengganti kompresor baru tanpa membersihkan residu asam ini secara total, kompresor baru yang bernilai puluhan juta rupiah dipastikan akan terbakar kembali hanya dalam hitungan minggu pemakaian.

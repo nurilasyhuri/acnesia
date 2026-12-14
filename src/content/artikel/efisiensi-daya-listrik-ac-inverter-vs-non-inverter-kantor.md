@@ -9,6 +9,10 @@ heroImage: '/images/products/ac-cassette.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Untuk kantor yang menyalakan AC **lebih dari 8 jam per hari**, **AC Inverter** mampu menghemat konsumsi listrik hingga **25%–40%** dibanding AC Non-Inverter karena kompresor menyesuaikan kecepatan secara halus tanpa lonjakan *starting current* berulang. AC Non-Inverter lebih cocok untuk ruangan yang hanya dipakai sesekali (seperti ruang tamu atau ruang meeting singkat).
+
 Biaya tagihan listrik pendingin udara (*air conditioning*) menyumbang sekitar **50% hingga 65% dari total beban operasional listrik bulanan** pada gedung perkantoran dan ruang usaha komersial di Indonesia. Dalam proses pengadaan unit baru (*procurement*), divisi *purchasing* sering kali tergoda memilih unit AC konvensional (*non-inverter / fixed speed*) semata-mata karena harga belinya 15%–25% lebih murah di awal.
 
 Namun, apakah penghematan harga beli tersebut sepadan dengan lonjakan tagihan listrik PLN setiap bulannya?

@@ -17,6 +17,10 @@ heroImage: '/images/services/jual-beli-ac-bekas.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Layanan **jual beli borongan & tukar tambah AC bekas kantor** membantu perusahaan mencairkan nilai aset AC lama saat renovasi gedung, relokasi kantor, atau peremajaan ke unit inverter. Penilaian harga borongan didasarkan pada kapasitas PK, merek (Daikin, Panasonic, Mitsubishi, dll.), kondisi kompresor, jumlah unit, dan kemudahan pembongkaran.
+
 **Ringkasan Penting untuk Manajemen Aset & General Affair:**
 - **Terima Borongan Segala Kondisi:** Sentra AC menerima pembelian borongan maupun lelang puluhan hingga ratusan unit AC bekas eks-kantor, bank, hotel, pabrik, dan instansi (baik kondisi hidup normal, rusak kompresor, maupun mati total).
 - **Program Trade-In (Tukar Tambah B2B):** Nilai jual unit AC lama Anda dapat langsung dipotongkan sebagai diskon pengadaan unit AC baru berteknologi Inverter yang lebih hemat listrik hingga 30–50%.

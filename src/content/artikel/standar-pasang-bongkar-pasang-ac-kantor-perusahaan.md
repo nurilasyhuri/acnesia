@@ -17,6 +17,10 @@ heroImage: '/images/services/instalasi-ac-profesional.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> **Standar bongkar pasang AC kantor** yang aman wajib menjalankan prosedur **pump-down** (mengembalikan freon ke unit outdoor sebelum pipa dilepas) saat bongkar, serta **vakum sistem minimal 15–30 menit** (hingga -30 inHg) dan uji kebocoran tekanan sebelum membuka katup freon saat pasang ulang agar kompresor awet dan dingin maksimal.
+
 **Ringkasan Penting untuk Proyek Fit-Out & Relokasi Kantor:**
 - **80% Kerusakan Dini AC Berasal dari Instalasi Buruk:** Pemasangan tanpa mesin vakum atau penggunaan pipa tembaga tipis (<0.5 mm) adalah penyebab utama AC baru cepat bocor freon dan kompresor jebol.
 - **Prosedur Pump-Down Saat Bongkar AC:** Sebelum unit AC kantor dibongkar untuk dipindahkan ke gedung baru, freon wajib disimpan kembali ke dalam kompresor (*pump-down*) agar tidak terbuang sia-sia.

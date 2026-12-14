@@ -9,6 +9,10 @@ heroImage: '/images/services/service-ac.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Perawatan **sistem AC VRV/VRF gedung bertingkat** berbeda dari AC split biasa karena memakai satu sistem outdoor untuk banyak indoor dengan kontrol inverter presisi. Maintenance wajib mencakup pembersihan coil outdoor & filter indoor berkala, pengecekan *error code* via software diagnostik pabrikan, pemeriksaan isolasi pipa refrigerant, dan pembersihan *drain pump* tiap unit indoor.
+
 Sistem pendingin **VRV (Variable Refrigerant Volume)** atau **VRF (Variable Refrigerant Flow)** merupakan tulang punggung tata udara modern pada gedung perkantoran bertingkat, hotel bintang, hingga rumah sakit modern. Keunggulannya terletak pada efisiensi energi yang tinggi: satu unit outdoor sentral berkapasitas besar sanggup melayani puluhan unit indoor secara mandiri dengan kecepatan kompresor inverter yang menyesuaikan beban pendinginan ruangan secara dinamis.
 
 Namun, di balik efisiensi tingginya, sistem VRV/VRF memiliki tingkat kerumitan elektronik dan refrigerasi yang sangat tinggi. Kesalahan penanganan teknisi abal-abal yang memperlakukan VRV seperti AC split rumah tangga biasa dapat berakibat fatal: kompresor inverter terbakar, oli terjebak, dan gedung mengalami kerugian operasional puluhan juta rupiah.

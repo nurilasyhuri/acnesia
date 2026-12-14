@@ -5,10 +5,12 @@ publishDate: '01 November 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'HVAC Komersial'
 tags: ["vav box", "variable air volume", "ac central gedung", "efisiensi energi hvac", "jasa pembuatan ducting ac", "kontraktor ducting bjls", "harga pasang ducting per m2", "jasa fabrikasi ducting pabrik"]
-heroImage: 'https://images.unsplash.com/photo-1541888946425-d0fbb18615f8?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/services/ac-gedung-solusi.webp'
 ---
 
-# Panduan Pemasangan VAV (Variable Air Volume) Box Hemat Energi Gedung Bertingkat
+## Jawaban Singkat
+
+> **VAV Box (*Variable Air Volume*)** mengatur debit udara dingin secara otomatis di setiap zona gedung bertingkat berdasarkan suhu aktual ruangan. Pemasangan yang benar wajib menyediakan **jarak lurus (*straight duct*) minimal 3–5× diameter duct di sisi inlet**, kalibrasi sensor *differential pressure*, serta akses panel servis di plafon untuk perawatan damper dan aktuator.
 
 Pada gedung perkantoran bertingkat (*commercial high-rise office*), kebutuhan beban pendinginan di setiap ruangan bersifat dinamis sepanjang hari. Ruang rapat di sisi barat gedung membutuhkan suplai udara dingin maksimal saat terik matahari sore dan dipenuhi puluhan orang. Namun satu jam kemudian ketika rapat selesai, ruangan tersebut kosong dan hanya membutuhkan seperlima debit udara normal.
 

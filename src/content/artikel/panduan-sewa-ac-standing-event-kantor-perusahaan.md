@@ -18,6 +18,10 @@ heroImage: '/images/services/sewa-ac-standing.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Untuk **event kantor, seminar, pameran, atau tenda outdoor**, patokan praktis **sewa AC Floor Standing 5 PK** adalah **1 unit per 40–60 m²** untuk ruang tertutup atau **1 unit per 25–35 m²** untuk tenda semi-terbuka/outdoor. Pastikan daya listrik lokasi (3-phase 380V atau genset cadangan) siap minimal **4.000–5.000 Watt per unit 5 PK**.
+
 **Ringkasan Penting bagi Tim GA, Event Organizer & Procurement:**
 - **Kapasitas Unit:** Gunakan **AC Floor Standing 5 PK** untuk ruangan/tenda seluas **40–70 m²** per unit, dan **AC Floor Standing 10 PK** untuk aula/tenda roder seluas **80–150 m²** per unit.
 - **Kesiapan Kelistrikan:** Pastikan ketersediaan daya listrik **1 Phase / 3 Phase (380V)** dari panel gedung atau genset minimal **4.000 Watt (5 PK)** hingga **9.500 Watt (10 PK)** per unit.

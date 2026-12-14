@@ -18,6 +18,10 @@ heroImage: '/images/services/pengadaan-ac-kantor.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Pengadaan **AC perusahaan dan kantor B2B** yang tepat dimulai dari **survei beban pendinginan (BTU/PK)**, pemilihan tipe unit sesuai fungsi ruangan (Split, Cassette, Ducted, atau VRV), spesifikasi pipa tembaga minimal ketebalan **0,6–0,8 mm (ASTM B280)** untuk R32/R410A, serta kejelasan garansi resmi unit dan garansi instalasi.
+
 **Ringkasan Eksekutif untuk Tim Procurement & General Affair (GA):**
 - **Administrasi Kepatuhan Audit:** Pengadaan AC skala perusahaan wajib dilengkapi **Surat Penawaran Harga (Quotation/RAB)**, **Purchase Order (PO) / SPK**, **Berita Acara Serah Terima (BAST/BAP)**, serta **e-Faktur Pajak PPN**.
 - **Pemilihan Tipe Unit Komersial:** Sesuaikan tipe unit dengan fungsi ruang—gunakan **[AC Split Wall Mounted](/produk/ac-split-wall-mounted/)** untuk ruang kerja staf privat, **[AC Cassette 4-Way](/produk/ac-cassette-4-way/)** untuk *open-space office* & ruang rapat, serta **[AC Floor Standing](/produk/ac-floor-standing-commercial/)** untuk aula atau lobi.

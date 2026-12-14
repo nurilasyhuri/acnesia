@@ -5,10 +5,12 @@ publishDate: '31 Oktober 2026'
 author: 'Tim HVAC Engineer Sentra AC'
 category: 'Desain & Rekayasa'
 tags: ["static pressure ducting", "ducting bjls", "ac central pabrik", "ahu industri", "jasa pembuatan ducting ac", "kontraktor ducting bjls", "harga pasang ducting per m2", "jasa fabrikasi ducting pabrik"]
-heroImage: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/services/ac-gedung-solusi.webp'
 ---
 
-# Perhitungan External Static Pressure (ESP) & Dimensi Ducting AC Central Pabrik
+## Jawaban Singkat
+
+> Perhitungan **static pressure dan dimensi ducting (BJLS/PIR)** pada AC Central pabrik menentukan apakah udara dingin sampai merata hingga ujung ruangan tanpa suara bising berlebih. Desain ideal memakai metode *Equal Friction* dengan kecepatan udara di *main duct* dijaga pada **6–8 m/s** dan *branch duct* pada **3–5 m/s**, disesuaikan dengan *External Static Pressure (ESP)* unit AHU/FCU.
 
 Keluhan yang paling sering muncul pasca pemasangan sistem Air Handling Unit (AHU) atau AC Split Duct di area produksi pabrik dan gudang industri adalah **hembusan udara di diffuser ujung ruangan terasa loyo, bising gemuruh di dekat unit mesin, atau motor fan terbakar akibat kelebihan beban arus**. Akar masalah dari kegagalan ini hampir selalu bersumber dari salah satu hal krusial: salah menghitung **External Static Pressure (ESP)** dan penentuan dimensi saluran udara (*ducting design*).
 

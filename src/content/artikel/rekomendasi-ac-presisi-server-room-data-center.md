@@ -9,6 +9,10 @@ heroImage: '/images/services/pengadaan-ac.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Ruang server dan data center yang beroperasi **24 jam nonstop** membutuhkan **AC Presisi (PAC)** dengan konfigurasi redundansi **N+1** untuk menjaga suhu stabil di **18°C–24°C** dan kelembapan relatif **45%–55% RH**. AC split rumah tangga tidak dirancang untuk beban panas sensibel tinggi 24/7 dan berisiko cepat rusak atau memicu kondensasi pada perangkat server.
+
 Mengandalkan AC split dinding (*comfort cooling*) untuk mendinginkan ruang server atau fasilitas pusat data (*data center*) adalah salah satu kesalahan paling fatal di divisi teknologi informasi perusahaan. AC split residensial dirancang khusus untuk kenyamanan manusia yang memprioritaskan pengurangan kelembapan udara (*latent cooling*), bukan untuk menyerap panas masif tanpa henti yang dipancarkan oleh puluhan rak server komputer (*sensible heat*).
 
 Perangkat keras server, storage, dan switch jaringan memerlukan **[AC Presisi (Precision Air Conditioning / PAC)](/solusi/)** yang mampu beroperasi tanpa jeda 24 jam sehari, 365 hari setahun, dengan toleransi suhu dan kelembapan yang sangat ketat.
